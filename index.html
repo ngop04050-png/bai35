@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f4f0">
+    <meta name="description" content="Biểu mẫu đăng ký tài khoản đơn giản, có kiểm tra dữ liệu bằng JavaScript.">
+    <title>Tạo tài khoản | Form đăng ký</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="bubble-field" aria-hidden="true">
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+        </div>
+        <a class="brand" href="#" aria-label="Trang chủ Form đăng ký">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span>mầm</span>
+        </a>
+
+        <div class="intro-copy">
+          <p class="eyebrow">BẮT ĐẦU HÀNH TRÌNH CỦA BẠN</p>
+          <h1 id="intro-title">Một tài khoản.<br>Thêm nhiều điều hay.</h1>
+          <p class="intro-description">
+            Tạo tài khoản chỉ với vài thông tin cơ bản. Chúng tôi luôn ưu tiên
+            quyền riêng tư của bạn.
+          </p>
+        </div>
+
+        <aside class="privacy-note" aria-labelledby="privacy-title">
+          <span class="privacy-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3 19 6v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div>
+            <h2 id="privacy-title">Quyền riêng tư là trên hết</h2>
+            <p>Mật khẩu chỉ được kiểm tra trên trang này, không lưu vào trình duyệt.</p>
+          </div>
+        </aside>
+
+        <p class="intro-footer">BÀI TẬP 35 &nbsp;·&nbsp; FORM ĐĂNG KÝ</p>
+      </section>
+
+      <section class="form-panel" aria-labelledby="form-title">
+        <div class="form-content">
+          <div class="form-heading">
+            <p class="eyebrow">CHÀO MỪNG BẠN</p>
+            <h2 id="form-title">Tạo tài khoản</h2>
+            <p class="form-subtitle">Điền thông tin bên dưới để đăng ký.</p>
+          </div>
+
+          <form id="signup-form" novalidate>
+            <div class="field">
+              <label for="name">Họ và tên</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Ví dụ: Nguyễn Minh Anh"
+                required
+              >
+              <small class="field-error" id="name-error"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Địa chỉ email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="ban@email.com"
+                required
+              >
+              <small class="field-error" id="email-error"></small>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="password">Mật khẩu</label>
+                <span class="label-hint">Ít nhất 8 ký tự</span>
+              </div>
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="new-password"
+                placeholder="Tạo mật khẩu an toàn"
+                aria-describedby="password-hint password-error"
+                required
+              >
+              <small class="password-hint" id="password-hint">Gồm chữ hoa, chữ thường và số.</small>
+              <small class="field-error" id="password-error"></small>
+            </div>
+
+            <div class="terms-field">
+              <input id="terms" name="terms" type="checkbox" required>
+              <label for="terms">Tôi đồng ý với <a href="#terms-note">điều khoản sử dụng</a>.</label>
+            </div>
+            <small class="field-error terms-error" id="terms-error"></small>
+
+            <div class="form-message" id="form-message" role="status" aria-live="polite" hidden></div>
+
+            <button type="submit">
+              <span>Tạo tài khoản</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+
+          <p class="storage-note">
+            Thông tin tên và email được lưu trên thiết bị này.
+            <a href="#terms-note">Tìm hiểu thêm</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer" id="terms-note">
+      <span>Thông tin đăng ký được lưu cục bộ trên trình duyệt của bạn.</span>
+      <span>Không gửi dữ liệu đến máy chủ.</span>
+    </footer>
+  </body>
+</html>
